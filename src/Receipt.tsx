@@ -93,10 +93,12 @@ export const Receipt = forwardRef<HTMLDivElement, { doc: DocData; toKobo: (s: st
           {doc.customerAddress ? <div>{doc.customerAddress}</div> : null}
           {doc.customerPhone ? <div>{doc.customerPhone}</div> : null}
         </div>
-        {(isQuote && doc.validUntil) || (!isQuote && doc.paidBy) ? (
+        {shop.bankName && shop.accountNumber ? (
           <div className="flex-1 rounded border border-slate-300 p-3">
-            <div className="text-[11px] uppercase tracking-wide text-slate-500">{isQuote ? 'Valid until' : 'Paid by'}</div>
-            <div className="text-[16px] font-bold">{isQuote ? formatDate(doc.validUntil) : doc.paidBy}</div>
+            <div className="text-[11px] uppercase tracking-wide text-slate-500">Bank details</div>
+            <div className="text-[16px] font-bold">{shop.bankName}</div>
+            <div>{shop.accountName}</div>
+            <div className="text-[14px] font-bold"><b>Acct:</b> {shop.accountNumber}</div>
           </div>
         ) : null}
       </div>
@@ -135,14 +137,7 @@ export const Receipt = forwardRef<HTMLDivElement, { doc: DocData; toKobo: (s: st
             <div className="text-[11px] uppercase tracking-wide text-slate-500">Amount in words</div>
             <div className="font-bold">{amountInWords(doc.totalKobo)}</div>
           </div>
-          {shop.bankName && shop.accountNumber ? (
-            <div className="mt-3 rounded border border-slate-300 p-3 text-[14px]">
-              <div className="text-[11px] uppercase tracking-wide text-slate-500">Bank details</div>
-              <div>Bank: <b>{shop.bankName}</b></div>
-              <div>Account name: <b>{shop.accountName}</b></div>
-              <div>Account no: <b>{shop.accountNumber}</b></div>
-            </div>
-          ) : null}
+         
         </div>
         <div className="flex w-64 justify-between rounded px-4 py-3 text-[20px] font-bold text-white" style={{ background: c }}>
           <span>TOTAL</span>

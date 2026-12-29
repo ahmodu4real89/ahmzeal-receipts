@@ -22,9 +22,9 @@ export const shop = {
   regNumber: '3659551', // business registration (BN) number
 
   // Bank details printed on documents ('' to hide)
-  bankName: '',
-  accountName: '',
-  accountNumber: '',
+  bankName: 'FIDELITY BANK',
+  accountName: 'AHMAD IBRAHIM MOHAMMED',
+  accountNumber: '6683969828',
 
   color: '#0e7490', // main colour of the receipt
   footer: 'Goods sold in good condition are not returnable',
