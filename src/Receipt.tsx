@@ -96,9 +96,9 @@ export const Receipt = forwardRef<HTMLDivElement, { doc: DocData; toKobo: (s: st
         {shop.bankName && shop.accountNumber ? (
           <div className="flex-1 rounded border border-slate-300 p-3">
             <div className="text-[11px] uppercase tracking-wide text-slate-500">Bank details</div>
-            <div className="text-[16px] font-bold">{shop.bankName}</div>
-            <div>{shop.accountName}</div>
-            <div className="text-[14px] font-bold"><b>Acct:</b> {shop.accountNumber}</div>
+            <div className="text-[14px] font-bold">{shop.bankName}</div>
+            <div className="text-[12px] font-bold">{shop.accountName}</div>
+            <div className="text-[16px] font-bold"><b>Acct:</b> {shop.accountNumber}</div>
           </div>
         ) : null}
       </div>

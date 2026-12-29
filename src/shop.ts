@@ -23,8 +23,11 @@ export const shop = {
 
   // Bank details printed on documents ('' to hide)
   bankName: 'FIDELITY BANK',
-  accountName: 'AHMAD IBRAHIM MOHAMMED',
-  accountNumber: '6683969828',
+  accountName: 'AHMZEAL BUSINESS ENTERPRISE ',
+  accountNumber: '5601345168',
+
+  
+
 
   color: '#0e7490', // main colour of the receipt
   footer: 'Goods sold in good condition are not returnable',
